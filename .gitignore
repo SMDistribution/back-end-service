@@ -14,7 +14,6 @@ yarn-debug.log*
 yarn-error.log*
 lerna-debug.log*
 
-.env
 # OS
 .DS_Store
 
@@ -32,7 +31,6 @@ lerna-debug.log*
 *.sublime-workspace
 
 # IDE - VSCode
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -41,3 +39,4 @@ lerna-debug.log*
 yarn.lock
 ormconfig.json
 
+config.bat
